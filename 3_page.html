@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>TECHNOVA 2027 | Speakers</title>
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+        <link rel="stylesheet" href="css/style.css" />
+    </head>
+
+    <body class="bg-white text-slate-800 dark:bg-slate-900 dark:text-slate-100">
+        <header class="border-b border-slate-200 dark:border-slate-700">
+            <nav class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 p-4">
+                <a href="index.html" class="text-xl font-bold text-indigo-700 dark:text-sky-400">TECHNOVA 2027</a>
+
+                <ul class="flex flex-wrap items-center gap-4">
+                    <li>
+                        <a href="index.html" class="hover:text-indigo-700 hover:underline dark:hover:text-sky-400"
+                            >Home</a
+                        >
+                    </li>
+                    <li>
+                        <a href="2_page.html" class="hover:text-indigo-700 hover:underline dark:hover:text-sky-400"
+                            >Schedule</a
+                        >
+                    </li>
+                    <li><a href="3_page.html" class="font-semibold text-indigo-700 dark:text-sky-400">Speakers</a></li>
+                    <li>
+                        <a href="4_page.html" class="hover:text-indigo-700 hover:underline dark:hover:text-sky-400"
+                            >Register</a
+                        >
+                    </li>
+                    <li>
+                        <button
+                            type="button"
+                            onclick="toggleTheme()"
+                            class="rounded border border-slate-300 px-3 py-1 hover:bg-slate-100 dark:border-slate-600 dark:hover:bg-slate-800">
+                            Dark / Light
+                        </button>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section class="bg-indigo-950 text-white">
+                <div class="mx-auto max-w-6xl px-4 py-12">
+                    <h1 class="text-4xl font-bold">Our Speakers</h1>
+                    <p class="mt-4 text-lg">
+                        Meet the six experts who will speak at TECHNOVA 2027. (All speakers are fictional.)
+                    </p>
+                </div>
+            </section>
+
+            <section class="mx-auto max-w-6xl px-4 py-12">
+                <h2 class="text-3xl font-bold">Speakers</h2>
+
+                <div class="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+                    <article class="rounded-lg border border-slate-200 p-4 hover:shadow-lg dark:border-slate-700">
+                        <img
+                            src="assets/images/speaker-sofie-janssens.jpg"
+                            alt="Dr. Sofie Janssens speaking into a microphone on stage"
+                            class="h-64 w-full rounded object-cover" />
+                        <h3 class="mt-4 text-xl font-bold">Dr. Sofie Janssens</h3>
+                        <p class="text-sm font-semibold text-indigo-700 dark:text-sky-400">
+                            Head of AI Research, NeuralForge
+                        </p>
+                        <p class="mt-2">Sofie builds AI tools for hospitals and teaches machine learning.</p>
+                        <p class="mt-2 text-sm"><strong>Topic:</strong> Artificial Intelligence keynote</p>
+                    </article>
+
+                    <article class="rounded-lg border border-slate-200 p-4 hover:shadow-lg dark:border-slate-700">
+                        <img
+                            src="assets/images/speaker-laura-verbeke.jpg"
+                            alt="Laura Verbeke smiling and holding a folder in front of a whiteboard"
+                            class="h-64 w-full rounded object-cover" />
+                        <h3 class="mt-4 text-xl font-bold">Laura Verbeke</h3>
+                        <p class="text-sm font-semibold text-indigo-700 dark:text-sky-400">
+                            Frontend Developer, ByteHarbor
+                        </p>
+                        <p class="mt-2">Laura makes fast and easy-to-use websites and loves helping beginners.</p>
+                        <p class="mt-2 text-sm"><strong>Topic:</strong> Web development workshop</p>
+                    </article>
+
+                    <article class="rounded-lg border border-slate-200 p-4 hover:shadow-lg dark:border-slate-700">
+                        <img
+                            src="assets/images/speaker-amira-el-idrissi.jpg"
+                            alt="Amira El Idrissi smiling and holding a notebook"
+                            class="h-64 w-full rounded object-cover" />
+                        <h3 class="mt-4 text-xl font-bold">Amira El Idrissi</h3>
+                        <p class="text-sm font-semibold text-indigo-700 dark:text-sky-400">Security Lead, CipherNest</p>
+                        <p class="mt-2">Amira is an ethical hacker who finds weak spots in apps before criminals do.</p>
+                        <p class="mt-2 text-sm"><strong>Topic:</strong> Cybersecurity session</p>
+                    </article>
+
+                    <article class="rounded-lg border border-slate-200 p-4 hover:shadow-lg dark:border-slate-700">
+                        <img
+                            src="assets/images/speaker-joseph-mugisha.jpg"
+                            alt="Joseph Mugisha speaking into a microphone at an event"
+                            class="h-64 w-full rounded object-cover" />
+                        <h3 class="mt-4 text-xl font-bold">Joseph Mugisha</h3>
+                        <p class="text-sm font-semibold text-indigo-700 dark:text-sky-400">
+                            Software Engineer, Quantra Labs
+                        </p>
+                        <p class="mt-2">Joseph has many years of experience building large software systems.</p>
+                        <p class="mt-2 text-sm"><strong>Topic:</strong> Writing clean code</p>
+                    </article>
+
+                    <article class="rounded-lg border border-slate-200 p-4 hover:shadow-lg dark:border-slate-700">
+                        <img
+                            src="assets/images/speaker-nina-de-smet.jpg"
+                            alt="Nina De Smet smiling and holding a clipboard"
+                            class="h-64 w-full rounded object-cover" />
+                        <h3 class="mt-4 text-xl font-bold">Nina De Smet</h3>
+                        <p class="text-sm font-semibold text-indigo-700 dark:text-sky-400">Founder, LaunchLoop</p>
+                        <p class="mt-2">Nina started her first company as a student and now helps young founders.</p>
+                        <p class="mt-2 text-sm"><strong>Topic:</strong> Startup and innovation panel</p>
+                    </article>
+
+                    <article class="rounded-lg border border-slate-200 p-4 hover:shadow-lg dark:border-slate-700">
+                        <img
+                            src="assets/images/speaker-mei-tanaka.jpg"
+                            alt="Mei Tanaka standing in front of website sketches"
+                            class="h-64 w-full rounded object-cover" />
+                        <h3 class="mt-4 text-xl font-bold">Mei Tanaka</h3>
+                        <p class="text-sm font-semibold text-indigo-700 dark:text-sky-400">
+                            Innovation Designer, Lumen Cloud
+                        </p>
+                        <p class="mt-2">Mei designs new digital products and user experiences.</p>
+                        <p class="mt-2 text-sm"><strong>Topic:</strong> Digital innovation</p>
+                    </article>
+                </div>
+            </section>
+        </main>
+
+        <footer class="bg-indigo-950 text-white">
+            <div class="mx-auto grid max-w-6xl gap-6 px-4 py-8 sm:grid-cols-3">
+                <div>
+                    <p class="text-lg font-bold">TECHNOVA 2027</p>
+                    <p class="text-sm">Discover. Innovate. Create.</p>
+                </div>
+                <div>
+                    <p class="font-bold">Contact</p>
+                    <p class="text-sm">hello@technova2027.example</p>
+                    <p class="text-sm">Antwerp, Belgium</p>
+                </div>
+                <div>
+                    <p class="font-bold">Follow us</p>
+                    <ul class="flex gap-4 text-sm">
+                        <li>
+                            <a href="https://www.instagram.com/" target="_blank" class="hover:underline">Instagram</a>
+                        </li>
+                        <li>
+                            <a href="https://www.linkedin.com/" target="_blank" class="hover:underline">LinkedIn</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>
