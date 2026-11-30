@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>TECHNOVA 2027 | Schedule</title>
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+        <link rel="stylesheet" href="css/style.css" />
+    </head>
+
+    <body class="bg-white text-slate-800 dark:bg-slate-900 dark:text-slate-100">
+        <header class="border-b border-slate-200 dark:border-slate-700">
+            <nav class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 p-4">
+                <a href="index.html" class="text-xl font-bold text-indigo-700 dark:text-sky-400">TECHNOVA 2027</a>
+
+                <ul class="flex flex-wrap items-center gap-4">
+                    <li>
+                        <a href="index.html" class="hover:text-indigo-700 hover:underline dark:hover:text-sky-400"
+                            >Home</a
+                        >
+                    </li>
+                    <li><a href="2_page.html" class="font-semibold text-indigo-700 dark:text-sky-400">Schedule</a></li>
+                    <li>
+                        <a href="3_page.html" class="hover:text-indigo-700 hover:underline dark:hover:text-sky-400"
+                            >Speakers</a
+                        >
+                    </li>
+                    <li>
+                        <a href="4_page.html" class="hover:text-indigo-700 hover:underline dark:hover:text-sky-400"
+                            >Register</a
+                        >
+                    </li>
+                    <li>
+                        <button
+                            type="button"
+                            onclick="toggleTheme()"
+                            class="rounded border border-slate-300 px-3 py-1 hover:bg-slate-100 dark:border-slate-600 dark:hover:bg-slate-800">
+                            Dark / Light
+                        </button>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section class="bg-indigo-950 text-white">
+                <div class="mx-auto max-w-6xl px-4 py-12">
+                    <h1 class="text-4xl font-bold">Event Schedule</h1>
+                    <p class="mt-4 text-lg">Here is the full programme for the day.</p>
+                    <p class="mt-2">20 March 2027 &nbsp;|&nbsp;Flanders Meeting &amp; Convention Center, Antwerp</p>
+                </div>
+            </section>
+
+            <section class="mx-auto max-w-4xl px-4 py-12">
+                <h2 class="text-3xl font-bold">Programme</h2>
+
+                <div class="mt-6 space-y-4">
+                    <article
+                        class="grid gap-2 rounded-lg border border-slate-200 p-4 md:grid-cols-4 dark:border-slate-700">
+                        <p class="text-2xl font-bold text-indigo-700 dark:text-sky-400">09:00</p>
+                        <div class="md:col-span-3">
+                            <h3 class="text-xl font-bold">Registration and welcome</h3>
+                            <p>Get your badge and a coffee.</p>
+                            <p class="mt-2 text-sm">Host: TECHNOVA team &nbsp;|&nbsp; Category: General</p>
+                        </div>
+                    </article>
+
+                    <article
+                        class="grid gap-2 rounded-lg border border-slate-200 p-4 md:grid-cols-4 dark:border-slate-700">
+                        <p class="text-2xl font-bold text-indigo-700 dark:text-sky-400">10:00</p>
+                        <div class="md:col-span-3">
+                            <h3 class="text-xl font-bold">Opening ceremony</h3>
+                            <p>The official start of TECHNOVA 2027.</p>
+                            <p class="mt-2 text-sm">Host: Mei Tanaka &nbsp;|&nbsp; Category: General</p>
+                        </div>
+                    </article>
+
+                    <article
+                        class="grid gap-2 rounded-lg border border-slate-200 p-4 md:grid-cols-4 dark:border-slate-700">
+                        <p class="text-2xl font-bold text-indigo-700 dark:text-sky-400">11:00</p>
+                        <div class="md:col-span-3">
+                            <h3 class="text-xl font-bold">Artificial Intelligence keynote</h3>
+                            <p>How AI works and how to use it in a good way.</p>
+                            <p class="mt-2 text-sm">Speaker: Dr. Sofie Janssens &nbsp;|&nbsp; Category: AI</p>
+                        </div>
+                    </article>
+
+                    <article
+                        class="grid gap-2 rounded-lg border border-slate-200 p-4 md:grid-cols-4 dark:border-slate-700">
+                        <p class="text-2xl font-bold text-indigo-700 dark:text-sky-400">12:00</p>
+                        <div class="md:col-span-3">
+                            <h3 class="text-xl font-bold">Web development workshop</h3>
+                            <p>Build a small website with HTML and Tailwind CSS.</p>
+                            <p class="mt-2 text-sm">Speaker: Laura Verbeke &nbsp;|&nbsp; Category: Web Development</p>
+                        </div>
+                    </article>
+
+                    <article
+                        class="grid gap-2 rounded-lg border border-slate-200 p-4 md:grid-cols-4 dark:border-slate-700">
+                        <p class="text-2xl font-bold text-indigo-700 dark:text-sky-400">13:00</p>
+                        <div class="md:col-span-3">
+                            <h3 class="text-xl font-bold">Lunch break</h3>
+                            <p>Lunch and time to visit the sponsor stands.</p>
+                            <p class="mt-2 text-sm">Host: TECHNOVA team &nbsp;|&nbsp; Category: Break</p>
+                        </div>
+                    </article>
+
+                    <article
+                        class="grid gap-2 rounded-lg border border-slate-200 p-4 md:grid-cols-4 dark:border-slate-700">
+                        <p class="text-2xl font-bold text-indigo-700 dark:text-sky-400">14:00</p>
+                        <div class="md:col-span-3">
+                            <h3 class="text-xl font-bold">Cybersecurity session</h3>
+                            <p>Learn how to protect your apps and data.</p>
+                            <p class="mt-2 text-sm">Speaker: Amira El Idrissi &nbsp;|&nbsp; Category: Cybersecurity</p>
+                        </div>
+                    </article>
+
+                    <article
+                        class="grid gap-2 rounded-lg border border-slate-200 p-4 md:grid-cols-4 dark:border-slate-700">
+                        <p class="text-2xl font-bold text-indigo-700 dark:text-sky-400">15:00</p>
+                        <div class="md:col-span-3">
+                            <h3 class="text-xl font-bold">Startup and innovation panel</h3>
+                            <p>Founders talk about turning ideas into companies.</p>
+                            <p class="mt-2 text-sm">Speaker: Nina De Smet &nbsp;|&nbsp; Category: Startups</p>
+                        </div>
+                    </article>
+
+                    <article
+                        class="grid gap-2 rounded-lg border border-slate-200 p-4 md:grid-cols-4 dark:border-slate-700">
+                        <p class="text-2xl font-bold text-indigo-700 dark:text-sky-400">16:00</p>
+                        <div class="md:col-span-3">
+                            <h3 class="text-xl font-bold">Networking session</h3>
+                            <p>Meet speakers, companies and other students.</p>
+                            <p class="mt-2 text-sm">Host: TECHNOVA team &nbsp;|&nbsp; Category: Networking</p>
+                        </div>
+                    </article>
+
+                    <article
+                        class="grid gap-2 rounded-lg border border-slate-200 p-4 md:grid-cols-4 dark:border-slate-700">
+                        <p class="text-2xl font-bold text-indigo-700 dark:text-sky-400">17:00</p>
+                        <div class="md:col-span-3">
+                            <h3 class="text-xl font-bold">Closing ceremony</h3>
+                            <p>Thank you words and the end of the festival.</p>
+                            <p class="mt-2 text-sm">Host: Joseph Mugisha &nbsp;|&nbsp; Category: General</p>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </main>
+
+        <footer class="bg-indigo-950 text-white">
+            <div class="mx-auto grid max-w-6xl gap-6 px-4 py-8 sm:grid-cols-3">
+                <div>
+                    <p class="text-lg font-bold">TECHNOVA 2027</p>
+                    <p class="text-sm">Discover. Innovate. Create.</p>
+                </div>
+                <div>
+                    <p class="font-bold">Contact</p>
+                    <p class="text-sm">hello@technova2027.example</p>
+                    <p class="text-sm">Antwerp, Belgium</p>
+                </div>
+                <div>
+                    <p class="font-bold">Follow us</p>
+                    <ul class="flex gap-4 text-sm">
+                        <li>
+                            <a href="https://www.instagram.com/" target="_blank" class="hover:underline">Instagram</a>
+                        </li>
+                        <li>
+                            <a href="https://www.linkedin.com/" target="_blank" class="hover:underline">LinkedIn</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>
