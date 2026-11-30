@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>TECHNOVA 2027 | Home</title>
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+        <link rel="stylesheet" href="css/style.css" />
+    </head>
+
+    <body class="bg-white text-slate-800 dark:bg-slate-900 dark:text-slate-100">
+        <header class="border-b border-slate-200 dark:border-slate-700">
+            <nav class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 p-4">
+                <a href="index.html" class="text-xl font-bold text-indigo-700 dark:text-sky-400">TECHNOVA 2027</a>
+
+                <ul class="flex flex-wrap items-center gap-4">
+                    <li><a href="index.html" class="font-semibold text-indigo-700 dark:text-sky-400">Home</a></li>
+                    <li>
+                        <a href="2_page.html" class="hover:text-indigo-700 hover:underline dark:hover:text-sky-400"
+                            >Schedule</a
+                        >
+                    </li>
+                    <li>
+                        <a href="3_page.html" class="hover:text-indigo-700 hover:underline dark:hover:text-sky-400"
+                            >Speakers</a
+                        >
+                    </li>
+                    <li>
+                        <a href="4_page.html" class="hover:text-indigo-700 hover:underline dark:hover:text-sky-400"
+                            >Register</a
+                        >
+                    </li>
+                    <li>
+                        <button
+                            type="button"
+                            onclick="toggleTheme()"
+                            class="rounded border border-slate-300 px-3 py-1 hover:bg-slate-100 dark:border-slate-600 dark:hover:bg-slate-800">
+                            Dark / Light
+                        </button>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section class="bg-indigo-950 text-white">
+                <div class="mx-auto grid max-w-6xl items-center gap-8 px-4 py-16 md:grid-cols-2">
+                    <div>
+                        <p class="text-sky-300">Discover. Innovate. Create.</p>
+                        <h1 class="mt-2 text-4xl font-bold md:text-5xl">TECHNOVA 2027</h1>
+                        <p class="mt-4 text-lg">
+                            A one-day technology festival for students, developers and tech lovers.
+                        </p>
+                        <p class="mt-4">20 March 2027 &nbsp;|&nbsp; Antwerp, Belgium</p>
+
+                        <div class="mt-6 flex flex-wrap gap-4">
+                            <a
+                                href="4_page.html"
+                                class="rounded bg-sky-500 px-5 py-3 font-semibold text-slate-900 hover:bg-sky-400"
+                                >Register Now</a
+                            >
+                            <a
+                                href="2_page.html"
+                                class="rounded border border-white px-5 py-3 font-semibold hover:bg-white hover:text-indigo-950"
+                                >Explore Schedule</a
+                            >
+                        </div>
+                    </div>
+                    <img
+                        src="assets/images/hero-network.svg"
+                        alt="Illustration of an AI chip connected to a network"
+                        class="w-full rounded-lg" />
+                </div>
+            </section>
+            <section class="mx-auto max-w-6xl px-4 py-12">
+                <h2 class="text-3xl font-bold">About the event</h2>
+                <p class="mt-4 max-w-3xl">
+                    TECHNOVA 2027 is a technology festival where you can learn about Artificial Intelligence, web
+                    development, cybersecurity and startups. It is for students, developers and anyone who loves
+                    technology. Join talks, workshops and meet new people.
+                </p>
+            </section>
+
+            <section class="bg-slate-100 dark:bg-slate-800">
+                <div class="mx-auto max-w-6xl px-4 py-12">
+                    <h2 class="text-3xl font-bold">Highlights</h2>
+                    <div class="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+                        <article class="rounded-lg bg-white p-6 shadow dark:bg-slate-900">
+                            <h3 class="text-lg font-bold">AI Sessions</h3>
+                            <p class="mt-2">Learn how artificial intelligence works.</p>
+                        </article>
+                        <article class="rounded-lg bg-white p-6 shadow dark:bg-slate-900">
+                            <h3 class="text-lg font-bold">Coding Workshops</h3>
+                            <p class="mt-2">Build a website with HTML and Tailwind.</p>
+                        </article>
+                        <article class="rounded-lg bg-white p-6 shadow dark:bg-slate-900">
+                            <h3 class="text-lg font-bold">Cybersecurity</h3>
+                            <p class="mt-2">Learn how to keep apps and data safe.</p>
+                        </article>
+                        <article class="rounded-lg bg-white p-6 shadow dark:bg-slate-900">
+                            <h3 class="text-lg font-bold">Networking</h3>
+                            <p class="mt-2">Meet speakers, companies and students.</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="mx-auto max-w-6xl px-4 py-12">
+                <h2 class="text-3xl font-bold">Featured speakers</h2>
+                <div class="mt-6 grid gap-6 sm:grid-cols-3">
+                    <article class="rounded-lg border border-slate-200 p-4 text-center dark:border-slate-700">
+                        <img
+                            src="assets/images/speaker-laura-verbeke.jpg"
+                            alt="Laura Verbeke smiling and holding a folder"
+                            class="mx-auto h-32 w-32 rounded-full object-cover" />
+                        <h3 class="mt-3 font-bold">Laura Verbeke</h3>
+                        <p class="text-sm">Web Development</p>
+                    </article>
+                    <article class="rounded-lg border border-slate-200 p-4 text-center dark:border-slate-700">
+                        <img
+                            src="assets/images/speaker-amira-el-idrissi.jpg"
+                            alt="Amira El Idrissi smiling and holding a notebook"
+                            class="mx-auto h-32 w-32 rounded-full object-cover" />
+                        <h3 class="mt-3 font-bold">Amira El Idrissi</h3>
+                        <p class="text-sm">Cybersecurity</p>
+                    </article>
+                    <article class="rounded-lg border border-slate-200 p-4 text-center dark:border-slate-700">
+                        <img
+                            src="assets/images/speaker-nina-de-smet.jpg"
+                            alt="Nina De Smet smiling and holding a clipboard"
+                            class="mx-auto h-32 w-32 rounded-full object-cover" />
+                        <h3 class="mt-3 font-bold">Nina De Smet</h3>
+                        <p class="text-sm">Startups</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="bg-slate-100 dark:bg-slate-800">
+                <div class="mx-auto max-w-6xl px-4 py-12">
+                    <h2 class="text-3xl font-bold">Tickets</h2>
+                    <div class="mt-6 grid gap-6 md:grid-cols-3">
+                        <article class="rounded-lg bg-white p-6 shadow dark:bg-slate-900">
+                            <h3 class="text-xl font-bold">Standard Pass</h3>
+                            <p class="mt-2 text-3xl font-bold">€15</p>
+                            <ul class="mt-4 list-disc pl-5">
+                                <li>General event access</li>
+                                <li>Keynote sessions</li>
+                            </ul>
+                            <a
+                                href="4_page.html"
+                                class="mt-6 block rounded bg-indigo-700 px-4 py-2 text-center text-white hover:bg-indigo-600"
+                                >Buy Standard</a
+                            >
+                        </article>
+
+                        <article class="rounded-lg border-4 border-sky-500 bg-white p-6 shadow dark:bg-slate-900">
+                            <p class="text-sm font-bold text-sky-600 dark:text-sky-400">RECOMMENDED</p>
+                            <h3 class="text-xl font-bold">VIP Pass</h3>
+                            <p class="mt-2 text-3xl font-bold">€35</p>
+                            <ul class="mt-4 list-disc pl-5">
+                                <li>All standard benefits</li>
+                                <li>Priority seating</li>
+                                <li>VIP networking access</li>
+                            </ul>
+                            <a
+                                href="4_page.html"
+                                class="mt-6 block rounded bg-sky-500 px-4 py-2 text-center font-semibold text-slate-900 hover:bg-sky-400"
+                                >Buy VIP</a
+                            >
+                        </article>
+                        <article class="rounded-lg bg-white p-6 shadow dark:bg-slate-900">
+                            <h3 class="text-xl font-bold">Student Pass</h3>
+                            <p class="mt-2 text-3xl font-bold">€10</p>
+                            <ul class="mt-4 list-disc pl-5">
+                                <li>Discounted student access</li>
+                                <li>Workshop access</li>
+                            </ul>
+                            <a
+                                href="4_page.html"
+                                class="mt-6 block rounded bg-indigo-700 px-4 py-2 text-center text-white hover:bg-indigo-600"
+                                >Buy Student</a
+                            >
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="mx-auto max-w-6xl px-4 py-12">
+                <h2 class="text-3xl font-bold">Venue</h2>
+                <div class="mt-6 grid gap-6 md:grid-cols-2">
+                    <div>
+                        <h3 class="text-xl font-bold">Flanders Meeting &amp; Convention Center Antwerp</h3>
+                        <address class="mt-2 not-italic">
+                            Koningin Astridplein 20-26<br />
+                            2018 Antwerpen, Belgium
+                        </address>
+                        <p class="mt-2">A modern conference centre next to Antwerp Central Station.</p>
+                        <a
+                            href="https://www.google.com/maps/dir/?api=1&amp;destination=Koningin+Astridplein+20,+2018+Antwerpen,+Belgium"
+                            target="_blank"
+                            class="mt-4 inline-block rounded bg-indigo-700 px-4 py-2 text-white hover:bg-indigo-600"
+                            >Get directions</a
+                        >
+                    </div>
+                </div>
+            </section>
+
+            <section class="mx-auto max-w-6xl px-4 py-12 text-center">
+                <h2 class="text-3xl font-bold">Ready to join TECHNOVA 2027?</h2>
+                <a
+                    href="4_page.html"
+                    class="mt-6 inline-block rounded bg-sky-500 px-6 py-3 font-semibold text-slate-900 hover:bg-sky-400"
+                    >Register Now</a
+                >
+            </section>
+        </main>
+
+        <footer class="bg-indigo-950 text-white">
+            <div class="mx-auto grid max-w-6xl gap-6 px-4 py-8 sm:grid-cols-3">
+                <div>
+                    <p class="text-lg font-bold">TECHNOVA 2027</p>
+                    <p class="text-sm">Discover. Innovate. Create.</p>
+                </div>
+                <div>
+                    <p class="font-bold">Contact</p>
+                    <p class="text-sm">hello@technova2027.example</p>
+                    <p class="text-sm">Antwerp, Belgium</p>
+                </div>
+                <div>
+                    <p class="font-bold">Follow us</p>
+                    <ul class="flex gap-4 text-sm">
+                        <li>
+                            <a href="https://www.instagram.com/" target="_blank" class="hover:underline">Instagram</a>
+                        </li>
+                        <li>
+                            <a href="https://www.linkedin.com/" target="_blank" class="hover:underline">LinkedIn</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

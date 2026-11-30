@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" role="img" aria-labelledby="t">
+  <title id="t">Glowing network of connected nodes around a microchip</title>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.45"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="500" rx="32" fill="#0b1026"/>
+  <circle cx="300" cy="250" r="220" fill="url(#glow)"/>
+  <g stroke="url(#g)" stroke-width="2" opacity="0.8" fill="none">
+    <path d="M300 250 L120 110 M300 250 L480 100 M300 250 L520 300 M300 250 L430 430 M300 250 L150 410 M300 250 L80 270"/>
+    <path d="M120 110 L80 270 L150 410 L430 430 L520 300 L480 100 Z" opacity="0.4"/>
+    <path d="M120 110 L250 60 L480 100 M80 270 L200 330 L150 410 M520 300 L400 340 L430 430" opacity="0.5"/>
+  </g>
+  <g fill="#38bdf8">
+    <circle cx="120" cy="110" r="9"/><circle cx="480" cy="100" r="11"/><circle cx="520" cy="300" r="8"/>
+    <circle cx="430" cy="430" r="10"/><circle cx="150" cy="410" r="8"/><circle cx="80" cy="270" r="10"/>
+  </g>
+  <g fill="#a78bfa"><circle cx="250" cy="60" r="6"/><circle cx="200" cy="330" r="6"/><circle cx="400" cy="340" r="6"/></g>
+  <rect x="235" y="185" width="130" height="130" rx="22" fill="#111a3d" stroke="url(#g)" stroke-width="4"/>
+  <g stroke="#a78bfa" stroke-width="4" stroke-linecap="round">
+    <path d="M265 185v-18M300 185v-18M335 185v-18M265 315v18M300 315v18M335 315v18M235 215h-18M235 250h-18M235 285h-18M365 215h18M365 250h18M365 285h18"/>
+  </g>
+  <text x="300" y="262" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="34" fill="#e0f2fe">AI</text>
+</svg>
