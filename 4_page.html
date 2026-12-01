@@ -9,24 +9,25 @@
             @custom-variant dark (&:where(.dark, .dark *));
         </style>
         <script src="js/main.js"></script>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
         <link rel="stylesheet" href="css/style.css" />
     </head>
 
-    <body class="bg-white text-slate-800 dark:bg-slate-900 dark:text-slate-100">
+    <body class="bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-100">
         <header class="border-b border-slate-200 dark:border-slate-700">
             <nav class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 p-4">
-                <a href="index.html" class="text-xl font-bold text-indigo-700 dark:text-sky-400">TECHNOVA 2027</a>
+                <a href="index.html" class="flex items-center gap-2 text-xl font-bold text-indigo-700 dark:text-sky-400">
+                    <img src="assets/images/logo.svg" alt="" class="h-8 w-8" />
+                    TECHNOVA
+                </a>
 
                 <ul class="flex flex-wrap items-center gap-4">
-                    <li><a href="index.html" class="hover:text-indigo-700 hover:underline dark:hover:text-sky-400">Home</a></li>
-                    <li><a href="2_page.html" class="hover:text-indigo-700 hover:underline dark:hover:text-sky-400">Schedule</a></li>
-                    <li><a href="3_page.html" class="hover:text-indigo-700 hover:underline dark:hover:text-sky-400">Speakers</a></li>
+                    <li><a href="index.html" class="hover:underline hover:text-indigo-700 dark:hover:text-sky-400">Home</a></li>
+                    <li><a href="2_page.html" class="hover:underline hover:text-indigo-700 dark:hover:text-sky-400">Schedule</a></li>
+                    <li><a href="3_page.html" class="hover:underline hover:text-indigo-700 dark:hover:text-sky-400">Speakers</a></li>
                     <li><a href="4_page.html" class="font-semibold text-indigo-700 dark:text-sky-400">Register</a></li>
                     <li>
-                        <button
-                            type="button"
-                            onclick="toggleTheme()"
-                            class="rounded border border-slate-300 px-3 py-1 hover:bg-slate-100 dark:border-slate-600 dark:hover:bg-slate-800">
+                        <button type="button" onclick="toggleTheme()" class="rounded border border-slate-300 px-3 py-1 hover:bg-slate-100 dark:border-slate-600 dark:hover:bg-slate-800">
                             Dark / Light
                         </button>
                     </li>
@@ -35,7 +36,6 @@
         </header>
 
         <main>
-            <!-- PAGE TITLE -->
             <section class="bg-indigo-950 text-white">
                 <div class="mx-auto max-w-6xl px-4 py-12">
                     <h1 class="text-4xl font-bold">Register</h1>
@@ -43,12 +43,10 @@
                 </div>
             </section>
 
-            <!-- REGISTRATION FORM -->
             <section class="mx-auto max-w-2xl px-4 py-12">
                 <h2 class="text-3xl font-bold">Registration form</h2>
 
-                <form id="register-form" class="mt-6 space-y-5 rounded-lg border border-slate-200 p-6 dark:border-slate-700">
-                    <!-- Full name: "for" on the label matches "id" on the input -->
+                <form class="mt-6 space-y-5 rounded-lg border p-6 border-slate-200 dark:border-slate-700">
                     <div>
                         <label for="name" class="block font-semibold">Full name *</label>
                         <input
@@ -56,10 +54,9 @@
                             id="name"
                             name="name"
                             required
-                            class="mt-1 w-full rounded border border-slate-300 p-2 focus:border-indigo-600 focus:outline-2 focus:outline-indigo-600 dark:border-slate-600 dark:bg-slate-800" />
+                            class="mt-1 w-full rounded border p-2 focus:border-indigo-600 focus:outline-2 focus:outline-indigo-600 border-slate-300 dark:border-slate-600 bg-slate-100 dark:bg-slate-800" />
                     </div>
 
-                    <!-- Email: type="email" makes the browser check for a valid email -->
                     <div>
                         <label for="email" class="block font-semibold">Email address *</label>
                         <input
@@ -67,40 +64,37 @@
                             id="email"
                             name="email"
                             required
-                            class="mt-1 w-full rounded border border-slate-300 p-2 focus:border-indigo-600 focus:outline-2 focus:outline-indigo-600 dark:border-slate-600 dark:bg-slate-800" />
+                            class="mt-1 w-full rounded border p-2 focus:border-indigo-600 focus:outline-2 focus:outline-indigo-600 border-slate-300 dark:border-slate-600 bg-slate-100 dark:bg-slate-800" />
                     </div>
 
-                    <!-- Phone (optional) -->
                     <div>
                         <label for="phone" class="block font-semibold">Phone number (optional)</label>
                         <input
                             type="tel"
                             id="phone"
                             name="phone"
-                            class="mt-1 w-full rounded border border-slate-300 p-2 focus:border-indigo-600 focus:outline-2 focus:outline-indigo-600 dark:border-slate-600 dark:bg-slate-800" />
+                            class="mt-1 w-full rounded border p-2 focus:border-indigo-600 focus:outline-2 focus:outline-indigo-600 border-slate-300 dark:border-slate-600 bg-slate-100 dark:bg-slate-800" />
                     </div>
 
-                    <!-- Ticket type: radio buttons with the same name = only one can be chosen -->
                     <fieldset>
                         <legend class="font-semibold">Ticket type *</legend>
-                        <!-- Each ticket is a clickable box. has-checked: changes the box when its radio is selected -->
                         <div class="mt-2 grid gap-4 sm:grid-cols-3">
-                            <label for="standard" class="flex cursor-pointer items-center gap-3 rounded-lg border-2 border-slate-300 p-4 hover:border-indigo-400 has-checked:border-indigo-600 has-checked:bg-indigo-50 dark:border-slate-600 dark:has-checked:bg-slate-800">
+                            <label for="standard" class="flex cursor-pointer items-center gap-3 rounded-lg border-2 p-4 hover:border-indigo-400 has-checked:border-indigo-600 border-slate-300 dark:border-slate-600 has-checked:bg-indigo-50 dark:has-checked:bg-slate-800">
                                 <input type="radio" id="standard" name="ticket" value="Standard" required class="h-4 w-4 accent-indigo-600" />
                                 Standard (€15)
                             </label>
-                            <label for="vip" class="flex cursor-pointer items-center gap-3 rounded-lg border-2 border-slate-300 p-4 hover:border-indigo-400 has-checked:border-indigo-600 has-checked:bg-indigo-50 dark:border-slate-600 dark:has-checked:bg-slate-800">
+                            <label for="vip" class="flex cursor-pointer items-center gap-3 rounded-lg border-2 p-4 hover:border-indigo-400 has-checked:border-indigo-600 border-slate-300 dark:border-slate-600 has-checked:bg-indigo-50 dark:has-checked:bg-slate-800">
                                 <input type="radio" id="vip" name="ticket" value="VIP" class="h-4 w-4 accent-indigo-600" />
                                 VIP (€35)
                             </label>
-                            <label for="student" class="flex cursor-pointer items-center gap-3 rounded-lg border-2 border-slate-300 p-4 hover:border-indigo-400 has-checked:border-indigo-600 has-checked:bg-indigo-50 dark:border-slate-600 dark:has-checked:bg-slate-800">
+                            <label for="student" class="flex cursor-pointer items-center gap-3 rounded-lg border-2 p-4 hover:border-indigo-400 has-checked:border-indigo-600 border-slate-300 dark:border-slate-600 has-checked:bg-indigo-50 dark:has-checked:bg-slate-800">
                                 <input type="radio" id="student" name="ticket" value="Student" class="h-4 w-4 accent-indigo-600" />
                                 Student (€10)
                             </label>
                         </div>
                     </fieldset>
 
-                    <!-- Terms and Conditions -->
+
                     <div class="flex items-center gap-2">
                         <input type="checkbox" id="terms" name="terms" required class="h-4 w-4 accent-indigo-600" />
                         <label for="terms">I agree to the Terms and Conditions *</label>
@@ -110,18 +104,14 @@
                         Register
                     </button>
 
-                    <!-- Success message: hidden at first, shown by JavaScript -->
-                    <p id="success-message" class="hidden rounded bg-green-100 p-4 text-green-800">
-                        Thank you! Your form is filled in correctly. This is a demo website, so your data is not sent or saved.
-                    </p>
                 </form>
             </section>
         </main>
 
-        <footer class="bg-indigo-950 text-white">
-            <div class="mx-auto grid max-w-6xl gap-6 px-4 py-8 sm:grid-cols-3">
+        <footer class="text-white bg-indigo-950 dark:bg-slate-950">
+            <div class="mx-auto grid max-w-6xl gap-6 px-4 py-8 text-center sm:grid-cols-3 sm:text-left">
                 <div>
-                    <p class="text-lg font-bold">TECHNOVA 2027</p>
+                    <p class="text-lg font-bold">TECHNOVA</p>
                     <p class="text-sm">Discover. Innovate. Create.</p>
                 </div>
                 <div>
@@ -131,26 +121,17 @@
                 </div>
                 <div>
                     <p class="font-bold">Follow us</p>
-                    <ul class="flex gap-4 text-sm">
-                        <li><a href="https://www.instagram.com/" target="_blank" class="hover:underline">Instagram</a></li>
-                        <li><a href="https://www.linkedin.com/" target="_blank" class="hover:underline">LinkedIn</a></li>
+                    <ul class="flex justify-center gap-4 text-sm sm:justify-start">
+                        <li>
+                            <a href="https://www.instagram.com/" target="_blank" class="flex items-center gap-2 hover:underline"><i class="fa-brands fa-instagram" aria-hidden="true"></i> Instagram</a>
+                        </li>
+                        <li>
+                            <a href="https://www.linkedin.com/" target="_blank" class="flex items-center gap-2 hover:underline"><i class="fa-brands fa-linkedin" aria-hidden="true"></i> LinkedIn</a>
+                        </li>
                     </ul>
                 </div>
             </div>
         </footer>
 
-        <!-- FORM JAVASCRIPT -->
-        <script>
-            const form = document.getElementById('register-form');
-            const message = document.getElementById('success-message');
-
-            // This runs only when all "required" fields are valid.
-            // If something is missing, the browser shows its own warning first.
-            form.addEventListener('submit', function (event) {
-                event.preventDefault(); // stop the page from reloading
-                message.classList.remove('hidden'); // show the success message
-                form.reset(); // empty the form
-            });
-        </script>
     </body>
 </html>
