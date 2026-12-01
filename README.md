@@ -13,13 +13,13 @@ I made it for **Milestone 1 – Web Foundation Full Stack + AI Engineering**, **
 - **Venue:** Flanders Meeting & Convention Center Antwerp, Koningin Astridplein 20-26, 2018 Antwerpen, Belgium
 - **For:** students, developers and technology lovers
 
-The speakers, ticket prices and sponsors are fictional. The venue is a real place.
+The speakers and ticket prices are fictional. The venue is a real place.
 
 ## Pages
 
 | Page | File | What is on it |
 |---|---|---|
-| Home | `index.html` | Hero with date and venue, countdown strip, about, highlights, featured speakers, 3 ticket tiers, venue with map, sponsors, call-to-action |
+| Home | `index.html` | Hero with date and venue, countdown strip, about, highlights, featured speakers, 3 ticket tiers, venue with map, call-to-action |
 | Schedule | `2_page.html` | Programme from 09:00 to 17:00 with time, title, description, speaker and category |
 | Speakers | `3_page.html` | 6 speaker cards with photo, name, job, short bio and topic |
 | Register | `4_page.html` | Registration form with name, email, phone, ticket type and Terms & Conditions |
@@ -29,7 +29,7 @@ The speakers, ticket prices and sponsors are fictional. The venue is a real plac
 - Semantic HTML: `header`, `nav`, `main`, `section`, `article`, `footer`, `form`, `fieldset`, `label`
 - One `h1` on every page and a correct heading order
 - **CSS Grid** for the ticket cards, speaker cards, highlights, schedule items and venue info boxes
-- **Flexbox** for the navigation, buttons, countdown strip and sponsors strip (with `flex-wrap`)
+- **Flexbox** for the navigation, buttons and countdown strip (with `flex-wrap`)
 - Mobile-first responsive design with Tailwind `sm:`, `md:` and `lg:` classes
 - Dark / light mode toggle (dark is the default, the choice is saved in `localStorage`)
 - Hover and keyboard focus styles on links, buttons and form fields
@@ -58,7 +58,7 @@ The speakers, ticket prices and sponsors are fictional. The venue is a real plac
 ├── 4_page.html       Register
 ├── css/style.css
 ├── js/main.js
-└── assets/images/    logo, hero picture, speaker photos, sponsor logos, screenshots
+└── assets/images/    logo, hero picture, speaker photos, screenshots
 ```
 
 ## Screenshots
@@ -71,5 +71,5 @@ The speakers, ticket prices and sponsors are fictional. The venue is a real plac
 ## Credits
 
 - Speaker photos: free photos from [Pexels](https://www.pexels.com/)
-- Logo, hero picture and sponsor logos: made for this project
+- Logo and hero picture: made for this project
 - Design inspiration: real tech conference websites such as Devoxx Belgium and Web Summit (no code copied)
